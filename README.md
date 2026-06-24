@@ -1,5 +1,5 @@
 Hi there! 👋
-I'm a Front-End Developer with 3+ years of experience—and if you're looking for someone who can build a responsive, scalable, and fully tested web app from scratch, I’ve got you covered.
+I'm a Front-End Developer with 4+ years of experience—and if you're looking for someone who can build a responsive, scalable, and fully tested web app from scratch, I’ve got you covered.
 
 I work with modern tools like HTML, CSS, JavaScript, Tailwind CSS, React.js, Next.js, TypeScript, and Redux Toolkit to bring polished, high-performing user experiences to life. I also integrate automated testing using Vitest, Jest, and Cypress, and I’m experienced in setting up CI/CD pipelines to keep the release process smooth and reliable.
 
